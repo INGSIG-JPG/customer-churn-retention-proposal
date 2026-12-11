@@ -1,0 +1,27 @@
+# Datos (no redistribuir)
+data/raw/
+data/processed/
+data/private/
+
+# Secretos
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Modelos entrenados
+models/
+*.joblib
+*.pkl
+
+# Sistema
+.DS_Store
+Thumbs.db
