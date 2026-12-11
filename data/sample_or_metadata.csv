@@ -1,0 +1,21 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+CH-0186,Male,1,No,No,12,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),67.23,806.76,Yes
+NC-0847,Male,0,Yes,No,52,Yes,No,DSL,Yes,No internet service,No,No internet service,Yes,No,Month-to-month,No,Mailed check,48.43,2518.36,No
+NC-1957,Female,1,Yes,Yes,26,Yes,No,No,No,No,No internet service,No internet service,No internet service,No,One year,Yes,Mailed check,21.1,548.6,No
+CH-1808,Male,1,Yes,No,6,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,84.77,508.62,Yes
+CH-0133,Male,1,Yes,No,18,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,55.23,994.14,Yes
+CH-1264,Female,0,No,No,12,Yes,No,Fiber optic,No,No internet service,No,No,Yes,No,One year,Yes,Credit card (automatic),84.96,1019.52,Yes
+NC-1864,Female,0,No,Yes,72,Yes,No,No,Yes,Yes,No,No internet service,Yes,No,One year,No,Mailed check,18.25,1314.0,No
+CH-1673,Female,0,No,Yes,51,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,90.64,4622.64,Yes
+CH-0812,Female,0,No,No,24,No,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),86.74,2081.76,Yes
+NC-0658,Female,0,Yes,Yes,25,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),33.44,836.0,No
+NC-1024,Female,0,No,No,1,Yes,No,DSL,No,Yes,No internet service,Yes,No internet service,No,One year,No,Credit card (automatic),41.49,41.49,No
+NC-2261,Female,0,Yes,No,34,Yes,No,Fiber optic,No,No internet service,No,No,No,No internet service,Two year,Yes,Bank transfer (automatic),118.75,4037.5,No
+NC-0754,Female,0,No,No,37,Yes,Yes,No,No internet service,Yes,No internet service,Yes,Yes,No,Month-to-month,Yes,Mailed check,55.88,2067.56,No
+NC-1933,Male,1,Yes,No,27,Yes,Yes,DSL,No,No internet service,Yes,No internet service,No,Yes,Month-to-month,Yes,Credit card (automatic),35.81,966.87,No
+NC-2489,Female,0,No,No,31,Yes,No,Fiber optic,Yes,Yes,Yes,No,No internet service,No,Month-to-month,No,Electronic check,104.92,3252.52,No
+NC-4311,Female,0,No,No,32,No,Yes,Fiber optic,No,No internet service,No internet service,Yes,No,Yes,One year,No,Credit card (automatic),97.09,3106.88,No
+NC-3407,Male,0,No,Yes,40,Yes,No,DSL,Yes,No internet service,Yes,No internet service,No internet service,Yes,Two year,No,Mailed check,66.03,2641.2,No
+NC-2772,Female,0,No,No,65,No,No,No,No internet service,No internet service,No,Yes,No,No internet service,Month-to-month,No,Credit card (automatic),35.26,2291.9,No
+CH-0834,Male,0,Yes,No,11,Yes,No,Fiber optic,No,No,Yes,No,No,No internet service,Month-to-month,No,Electronic check,91.69,1008.59,Yes
+NC-3326,Female,0,No,Yes,29,No,No,No,Yes,Yes,Yes,No,No,No,Two year,Yes,Mailed check,18.25,529.25,No
